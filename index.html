@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPNKEY — Fast Offline iOS Keyboard</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --fg: #111827;
+      --muted: #526072;
+      --accent: #0a84ff;
+      --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1116;
+        --card: #181c24;
+        --fg: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #2997ff;
+        --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 40px; }
+    .brand { font-size: 20px; font-weight: 700; letter-spacing: 0.04em; display: flex; align-items: center; gap: 10px; }
+    .badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; border-radius: 9px;
+      background: linear-gradient(180deg, #26a9ff, #0052e0);
+      color: #fff; font-size: 13px; font-weight: 800; letter-spacing: -0.02em;
+    }
+    nav { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+      border-radius: 8px; padding: 5px 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .hero {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      padding: 36px 28px; margin-bottom: 24px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 17px; color: var(--muted); margin: 0 0 24px; }
+    .pill {
+      display: inline-block; padding: 5px 11px; border-radius: 999px;
+      background: rgba(10, 132, 255, 0.12); color: var(--accent);
+      font-size: 13px; font-weight: 600; margin-bottom: 16px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      display: inline-block; padding: 11px 18px; border-radius: 11px;
+      background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px;
+    }
+    .btn.secondary {
+      background: var(--card); color: var(--fg); border: 1px solid var(--border);
+    }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="cs"] { display: none; }
+    body.cs [data-lang="en"] { display: none; }
+    body.cs [data-lang="cs"] { display: block; }
+    body.cs span[data-lang="cs"], body.cs a[data-lang="cs"] { display: inline; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body class="en">
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="badge">OK</span> OPNKEY</div>
+      <nav>
+        <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="cs">Soukromí</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="cs">Podpora</span></a>
+        <button class="lang-btn" id="langToggle" type="button">CZ</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div data-lang="en">
+        <div class="pill">100% Offline · Zero Tracking · iOS</div>
+        <h1>A fast, private keyboard built for real typing.</h1>
+        <p class="lead">OPNKEY combines a dedicated top number row, smooth 120Hz swipe typing, bilingual Czech &amp; English autocorrect, and a strictly local clipboard history — with zero network access.</p>
+        <div class="links">
+          <a class="btn" href="support.html">Setup &amp; Support</a>
+          <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <div data-lang="cs">
+        <div class="pill">100 % offline · Nulové sledování · iOS</div>
+        <h1>Rychlá a soukromá klávesnice pro každodenní psaní.</h1>
+        <p class="lead">OPNKEY spojuje horní řádek čísel, plynulé 120Hz psaní tahem (swipe), bilingvní českou a anglickou autokorekci i plně lokální historii schránky — s nulovým přístupem k internetu.</p>
+        <div class="links">
+          <a class="btn" href="support.html">Návod a podpora</a>
+          <a class="btn secondary" href="privacy.html">Zásady soukromí</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid" data-lang="en">
+      <div class="card"><h3>Top Number Row &amp; Numpad</h3><p>Always-visible digits 1–0 above letters, plus an automatic tactile numpad with +, −, ×, ÷, and # on code and phone fields.</p></div>
+      <div class="card"><h3>120Hz Swipe &amp; Diacritics</h3><p>Smooth glide typing with 1-tap full-word undo, bilingual CZ/EN autocorrect, and 160,000 zero-copy memory-mapped words.</p></div>
+      <div class="card"><h3>100% Local Clipboard</h3><p>Hardware-encrypted on-device clipboard history &amp; pinned snippets, automatically excluded from iCloud backups.</p></div>
+    </div>
+
+    <div class="grid" data-lang="cs">
+      <div class="card"><h3>Horní řádek čísel a numpad</h3><p>Čísla 1–0 hned nad písmeny plus automatický přehledný numpad s +, −, *, / a # při zadávání kódů a telefonních čísel.</p></div>
+      <div class="card"><h3>120Hz swipe a diakritika</h3><p>Plynulé psaní tahem s mazáním celého slova jedním klepnutím, bilingvní CZ/EN autokorekce a slovník 160 000 slov přímo v telefonu.</p></div>
+      <div class="card"><h3>100 % lokální schránka</h3><p>Šifrovaná historie schránky a připnuté snippety přímo v iPhonu, automaticky vyloučené ze záloh iCloud.</p></div>
+    </div>
+
+    <footer>
+      <span data-lang="en">© 2026 OPNKEY · Built offline-first · Data Not Collected</span>
+      <span data-lang="cs">© 2026 OPNKEY · 100 % offline · Žádná data se nesbírají</span>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('langToggle');
+    function setLang(l) {
+      document.body.className = l;
+      document.documentElement.lang = l;
+      btn.textContent = l === 'en' ? 'CZ' : 'EN';
+    }
+    btn.addEventListener('click', () => setLang(document.body.className === 'en' ? 'cs' : 'en'));
+    if ((navigator.language || '').toLowerCase().startsWith('cs')) setLang('cs');
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPNKEY — Support / Podpora</title>
+  <style>
+    :root {
+      --bg: #f5f7fb; --card: #ffffff; --fg: #111827; --muted: #526072;
+      --accent: #0a84ff; --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1116; --card: #181c24; --fg: #f3f4f6; --muted: #9ca3af;
+        --accent: #2997ff; --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 28px; }
+    .brand { font-size: 19px; font-weight: 700; text-decoration: none; color: var(--fg); display: flex; align-items: center; gap: 10px; }
+    .badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 32px; height: 32px; border-radius: 8px;
+      background: linear-gradient(180deg, #26a9ff, #0052e0);
+      color: #fff; font-size: 12px; font-weight: 800;
+    }
+    nav { display: flex; gap: 14px; align-items: center; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+      border-radius: 8px; padding: 5px 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    article {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 30px 26px;
+    }
+    h1 { margin: 0 0 12px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin: 24px 0 8px; font-size: 18px; }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); font-size: 14px; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="cs"] { display: none; }
+    body.cs [data-lang="en"] { display: none; }
+    body.cs [data-lang="cs"] { display: block; }
+    body.cs span[data-lang="cs"] { display: inline; }
+    body.en span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body class="en">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="badge">OK</span> OPNKEY</a>
+      <nav>
+        <a href="index.html"><span data-lang="en">Home</span><span data-lang="cs">Domů</span></a>
+        <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="cs">Soukromí</span></a>
+        <button class="lang-btn" id="langToggle" type="button">CZ</button>
+      </nav>
+    </header>
+
+    <article>
+      <div data-lang="en">
+        <h1>Support &amp; FAQ</h1>
+        <p class="muted">Need help setting up OPNKEY or have feedback? Email <a href="mailto:shplayercze@gmail.com">shplayercze@gmail.com</a>.</p>
+
+        <h2>How to enable OPNKEY on iPhone</h2>
+        <ol>
+          <li>Open <strong>Settings → General → Keyboard → Keyboards → Add New Keyboard… → OPNKEY</strong>.</li>
+          <li>Tap <strong>OPNKEY</strong> and enable <strong>Allow Full Access</strong> (for haptics, shared settings, and local clipboard history).</li>
+          <li>In any app, tap the globe icon 🌐 to switch to OPNKEY.</li>
+        </ol>
+
+        <h2>Tips &amp; Gestures</h2>
+        <ul>
+          <li><strong>Dismiss keyboard:</strong> Swipe straight down on the suggestion bar, panel header, or across the key grid.</li>
+          <li><strong>Move cursor:</strong> Drag left/right along the Spacebar.</li>
+          <li><strong>Delete whole words:</strong> Drag left from Backspace, or hold Backspace to delete continuously.</li>
+          <li><strong>Caps Lock:</strong> Double-tap Shift.</li>
+          <li><strong>Undo autocorrect or swipe:</strong> Tap Backspace once right after the space to restore your original word (and teach OPNKEY to keep it).</li>
+          <li><strong>Quick punctuation:</strong> Comma and period sit right next to the Spacebar; long-press for <code>! ? … : ;</code>.</li>
+        </ul>
+
+        <h2>Clipboard auto-capture without iOS popups</h2>
+        <p>Enable <strong>Capture clipboard when opening</strong> inside the OPNKEY app (Clipboard tab), then open <strong>iPhone Settings → Apps → OPNKEY → Paste from Other Apps → Allow</strong>. You can always use the manual <strong>+ Save</strong> button inside the 📋 panel instead.</p>
+      </div>
+
+      <div data-lang="cs">
+        <h1>Podpora a časté dotazy</h1>
+        <p class="muted">Potřebuješ pomoct nebo máš nápad na vylepšení? Napiš na <a href="mailto:shplayercze@gmail.com">shplayercze@gmail.com</a>.</p>
+
+        <h2>Jak zapnout OPNKEY na iPhonu</h2>
+        <ol>
+          <li>Otevři <strong>Nastavení → Obecné → Klávesnice → Klávesnice → Přidat novou klávesnici… → OPNKEY</strong>.</li>
+          <li>Klepni na <strong>OPNKEY</strong> a zapni <strong>Povolit úplný přístup (Full Access)</strong> (pro haptiku, sdílení nastavení a lokální historii schránky).</li>
+          <li>V libovolné aplikaci přepni glóbem 🌐 na OPNKEY.</li>
+        </ol>
+
+        <h2>Tipy a gesta</h2>
+        <ul>
+          <li><strong>Skrytí klávesnice:</strong> Swipni dolů z horní lišty návrhů, hlavičky panelu nebo přímým svislým tahem přes klávesy.</li>
+          <li><strong>Pohyb kurzoru:</strong> Táhnout prstem po mezerníku doleva/doprava.</li>
+          <li><strong>Mazání celých slov:</strong> Táhnout doleva z Backspace (nebo Backspace podržet pro plynulé mazání).</li>
+          <li><strong>Caps Lock:</strong> Dvojklik na Shift.</li>
+          <li><strong>Vrácení autokorekce nebo swipu:</strong> Jedno klepnutí na Backspace hned po opravě vrátí původní tvar a rovnou ho naučí.</li>
+          <li><strong>Rychlá interpunkce:</strong> Čárka i tečka jsou přímo vedle mezerníku; dlouhý stisk zobrazí <code>! ? … : ;</code>.</li>
+        </ul>
+
+        <h2>Automatické ukládání schránky bez hlášek iOS</h2>
+        <p>Zapni <strong>Zachytávat schránku při otevření</strong> v aplikaci OPNKEY (záložka Schránka) a poté nastav <strong>Nastavení iPhone → Aplikace → OPNKEY → Vkládání z jiných aplikací → Povolit</strong>. Kdykoli můžeš používat i ruční tlačítko <strong>+ Uložit</strong> uvnitř panelu 📋.</p>
+      </div>
+    </article>
+
+    <footer>
+      <span data-lang="en">© 2026 OPNKEY · Fast &amp; Private Offline Keyboard</span>
+      <span data-lang="cs">© 2026 OPNKEY · Rychlá a soukromá offline klávesnice</span>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('langToggle');
+    function setLang(l) {
+      document.body.className = l;
+      document.documentElement.lang = l;
+      btn.textContent = l === 'en' ? 'CZ' : 'EN';
+    }
+    btn.addEventListener('click', () => setLang(document.body.className === 'en' ? 'cs' : 'en'));
+    if ((navigator.language || '').toLowerCase().startsWith('cs')) setLang('cs');
+  </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPNKEY — Privacy Policy / Zásady soukromí</title>
+  <style>
+    :root {
+      --bg: #f5f7fb; --card: #ffffff; --fg: #111827; --muted: #526072;
+      --accent: #0a84ff; --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1116; --card: #181c24; --fg: #f3f4f6; --muted: #9ca3af;
+        --accent: #2997ff; --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--fg); line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 28px; }
+    .brand { font-size: 19px; font-weight: 700; text-decoration: none; color: var(--fg); display: flex; align-items: center; gap: 10px; }
+    .badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 32px; height: 32px; border-radius: 8px;
+      background: linear-gradient(180deg, #26a9ff, #0052e0);
+      color: #fff; font-size: 12px; font-weight: 800;
+    }
+    nav { display: flex; gap: 14px; align-items: center; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--accent); }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+      border-radius: 8px; padding: 5px 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    article {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 30px 26px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin: 26px 0 8px; font-size: 18px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      padding: 14px 16px; border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12); color: var(--fg);
+      font-weight: 600; margin: 16px 0;
+    }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="cs"] { display: none; }
+    body.cs [data-lang="en"] { display: none; }
+    body.cs [data-lang="cs"] { display: block; }
+    body.cs span[data-lang="cs"] { display: inline; }
+    body.en span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body class="en">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="badge">OK</span> OPNKEY</a>
+      <nav>
+        <a href="index.html"><span data-lang="en">Home</span><span data-lang="cs">Domů</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="cs">Podpora</span></a>
+        <button class="lang-btn" id="langToggle" type="button">CZ</button>
+      </nav>
+    </header>
+
+    <article>
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective date: December 22, 2026 · App: OPNKEY (<code>cz.opnkey.app</code>)</p>
+        <div class="highlight">Short version: OPNKEY collects zero data. It contains no network code, no analytics, no ads, and no cloud sync.</div>
+
+        <h2>1. Zero Network Access</h2>
+        <p>OPNKEY operates 100% offline. Neither the companion app nor the keyboard extension links any networking, web, cloud, or tracking frameworks. Nothing you type, swipe, or save is ever transmitted off your device.</p>
+
+        <h2>2. Why “Allow Full Access” Is Requested</h2>
+        <p>Basic typing, autocorrect, swipe typing, number row, and emoji work entirely locally. iOS requires Full Access for custom keyboards to provide:</p>
+        <ul>
+          <li>Tactile Core Haptics keystroke feedback,</li>
+          <li>Sharing preferences between the OPNKEY app and the keyboard extension via the local App Group container, and</li>
+          <li>Optional on-device clipboard history &amp; pinned snippets.</li>
+        </ul>
+
+        <h2>3. Local Clipboard History &amp; Backups</h2>
+        <ul>
+          <li>Clipboard history and pinned snippets are stored exclusively inside the app’s local App Group container on your iPhone using iOS hardware encryption (<code>completeFileProtectionUntilFirstUserAuthentication</code>).</li>
+          <li>The clipboard history file is explicitly marked <strong>excluded from iCloud Device Backups</strong> (<code>isExcludedFromBackup = true</code>).</li>
+          <li>Auto-capture is <strong>off by default</strong> and runs only if you enable it yourself in OPNKEY Settings. Unpinned items auto-expire according to your chosen retention period (24 hours by default), and you can delete items or clear history at any time.</li>
+        </ul>
+
+        <h2>4. Password &amp; Secure Fields</h2>
+        <p>When iOS marks a field as a password or secure text entry (<code>isSecureTextEntry</code>), OPNKEY automatically disables autocorrect, word suggestions, swipe decoding, personal-word learning, and quick-paste clipboard chips.</p>
+
+        <h2>5. Personal Dictionary &amp; Preferences</h2>
+        <p>Words you explicitly teach OPNKEY and your layout/haptics preferences are stored locally on your device only. Deleting the app permanently removes all locally stored data.</p>
+
+        <h2>6. Third-Party Services &amp; Tracking</h2>
+        <p>OPNKEY does not use third-party analytics, crash reporting SDKs, advertising identifiers, or tracking technologies.</p>
+
+        <h2>7. Contact</h2>
+        <p>For any privacy questions, contact: <a href="mailto:shplayercze@gmail.com">shplayercze@gmail.com</a></p>
+      </div>
+
+      <div data-lang="cs">
+        <h1>Zásady soukromí</h1>
+        <p class="meta">Účinnost od: 22. 12. 2026 · Aplikace: OPNKEY (<code>cz.opnkey.app</code>)</p>
+        <div class="highlight">Stručně: OPNKEY nesbírá žádná data. Neobsahuje síťový kód, analytiku, reklamy ani žádnou synchronizaci do cloudu.</div>
+
+        <h2>1. Nulový přístup k internetu</h2>
+        <p>OPNKEY funguje 100 % offline. Doprovodná aplikace ani klávesnicové rozšíření nelinkují žádné síťové, webové, cloudové ani sledovací frameworky. Nic, co napíšeš, swipneš nebo uložíš, nikdy neopustí tvůj iPhone.</p>
+
+        <h2>2. Proč žádáme o „Úplný přístup (Full Access)“</h2>
+        <p>iOS vyžaduje povolení Úplného přístupu u vlastních klávesnic pro tyto lokální funkce:</p>
+        <ul>
+          <li>Haptická odezva přes Core Haptics,</li>
+          <li>Sdílení nastavení mezi aplikací OPNKEY a klávesnicí přes lokální App Group kontejner,</li>
+          <li>Volitelná lokální historie schránky a připnuté snippety.</li>
+        </ul>
+
+        <h2>3. Lokální historie schránky a zálohy</h2>
+        <ul>
+          <li>Historie schránky i připnuté snippety jsou uložené výhradně lokálně v zařízení a chráněné hardwarovým šifrováním iOS (<code>completeFileProtectionUntilFirstUserAuthentication</code>).</li>
+          <li>Soubor s historií schránky je výslovně <strong>vyloučen ze záloh iCloud</strong> (<code>isExcludedFromBackup = true</code>).</li>
+          <li>Automatické zachytávání je ve výchozím nastavení <strong>vypnuté</strong> a aktivuje se jen tehdy, když ho sám zapneš v nastavení OPNKEY. Nepřipnuté položky se automaticky mažou (výchozí 24 hodin) a můžeš je kdykoli smazat ručně.</li>
+        </ul>
+
+        <h2>4. Hesla a zabezpečená pole</h2>
+        <p>V polích označených systémem jako heslo (<code>isSecureTextEntry</code>) OPNKEY automaticky vypíná autokorekci, návrhy slov, swipe dekodér, učení osobních slov i čip rychlého vložení ze schránky.</p>
+
+        <h2>5. Osobní slovník a nastavení</h2>
+        <p>Vlastní naučená slova i preference rozložení a haptiky jsou uložené výhradně lokálně. Odinstalováním aplikace se všechna lokální data trvale smažou.</p>
+
+        <h2>6. Služby třetích stran</h2>
+        <p>OPNKEY nepoužívá žádnou analytiku třetích stran, reklamy ani sledovací technologie.</p>
+
+        <h2>7. Kontakt</h2>
+        <p>S jakýmkoli dotazem k soukromí se ozvi na: <a href="mailto:shplayercze@gmail.com">shplayercze@gmail.com</a></p>
+      </div>
+    </article>
+
+    <footer>
+      <span data-lang="en">© 2026 OPNKEY · Data Not Collected</span>
+      <span data-lang="cs">© 2026 OPNKEY · Žádná data se nesbírají</span>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('langToggle');
+    function setLang(l) {
+      document.body.className = l;
+      document.documentElement.lang = l;
+      btn.textContent = l === 'en' ? 'CZ' : 'EN';
+    }
+    btn.addEventListener('click', () => setLang(document.body.className === 'en' ? 'cs' : 'en'));
+    if ((navigator.language || '').toLowerCase().startsWith('cs')) setLang('cs');
+  </script>
+</body>
+</html>
